@@ -1,0 +1,68 @@
+{
+  "comparison_table": [
+    {
+      "metric": "Exact Match",
+      "gpt-4o": 0.2245,
+      "llama-3-70b": 0.3542,
+      "winner": "llama-3-70b"
+    },
+    {
+      "metric": "Token F1",
+      "gpt-4o": 0.6698,
+      "llama-3-70b": 0.7448,
+      "winner": "llama-3-70b"
+    },
+    {
+      "metric": "ROUGE-L",
+      "gpt-4o": 0.6436,
+      "llama-3-70b": 0.7083,
+      "winner": "llama-3-70b"
+    },
+    {
+      "metric": "Semantic Similarity",
+      "gpt-4o": 0.8037,
+      "llama-3-70b": 0.8462,
+      "winner": "llama-3-70b"
+    },
+    {
+      "metric": "Grounding Rate",
+      "gpt-4o": 1.0,
+      "llama-3-70b": 1.0,
+      "winner": "tie"
+    },
+    {
+      "metric": "Avg Confidence",
+      "gpt-4o": 0.915,
+      "llama-3-70b": 0.926,
+      "winner": "neutral"
+    },
+    {
+      "metric": "Abstention Rate",
+      "gpt-4o": 0.02,
+      "llama-3-70b": 0.04,
+      "winner": "neutral"
+    },
+    {
+      "metric": "Avg Latency (ms)",
+      "gpt-4o": 1705.4,
+      "llama-3-70b": 3453.5,
+      "winner": "gpt-4o"
+    },
+    {
+      "metric": "Total Cost (USD)",
+      "gpt-4o": 0.1537,
+      "llama-3-70b": 0.0284,
+      "winner": "llama-3-70b"
+    }
+  ],
+  "wins": {
+    "gpt-4o": 1,
+    "llama-3-70b": 5
+  },
+  "findings": [
+    "llama-3-70b achieves higher Token F1 (0.745 vs 0.670), indicating slightly better answer quality.",
+    "gpt-4o is 2.0x faster (1705ms vs 3454ms avg latency).",
+    "llama-3-70b is significantly cheaper ($0.0284 vs $0.1537 for 50 samples).",
+    "Largest performance gap is on yes_no questions: llama-3-70b leads by 0.846 F1 points."
+  ]
+}
